@@ -29,12 +29,20 @@ jobs:
           set -euo pipefail
           KEY="27de0f61ab35ff74f1126a5513e5fcb4"
           KEY_URL="https://hachemigamer2010-lab.github.io/koranova/${KEY}.txt"
-          PUBLIC_KEY="$(curl --fail --silent --show-error --location "$KEY_URL")"
+          PUBLIC_KEY=""
+          for attempt in {1..30}; do
+            PUBLIC_KEY="$(curl --fail --silent --show-error --location "$KEY_URL" 2>/dev/null || true)"
+            if [ "$PUBLIC_KEY" = "$KEY" ]; then
+              echo "Public key file verified."
+              break
+            fi
+            echo "Waiting for GitHub Pages to publish the key file ($attempt/30)..."
+            sleep 10
+          done
           if [ "$PUBLIC_KEY" != "$KEY" ]; then
-            echo "The public key file is missing or its content does not match."
+            echo "The public key file was not published with the expected content."
             exit 1
           fi
-          echo "Public key file verified."
 
       - name: Submit the KoraNova homepage to IndexNow
         shell: bash
