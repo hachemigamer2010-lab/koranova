@@ -1,16 +1,31 @@
-# KoraNova website
-Preview: run `python3 -m http.server 8000` in this folder, then open http://localhost:8000
+# KoraNova official website
 
-## Deploy free on Cloudflare Pages
-1. In the Cloudflare dashboard open Workers & Pages, create a Pages project and choose direct upload.
-2. Upload this folder and deploy. You get a free *.pages.dev address.
-3. Replace YOUR-SITE.pages.dev in index.html, robots.txt and sitemap.xml with it, then upload again.
+Official website: https://hachemigamer2010-lab.github.io/koranova/
 
-## Assets you need to provide
-- Logo (the current wordmark is text)
-- Hero artwork if you want it instead of the trailer thumbnail
-- Approved screenshots (the gallery currently loads images from your itch.io page)
-- Trailer: the ID is set in the data-v attribute and links in index.html
+KoraNova is a football player career game in development. This is a static HTML, CSS and JavaScript site hosted with GitHub Pages.
 
-## Your media
-Run `python3 fetch_media.py` once in this folder to store the trailer thumbnail and itch.io images locally. Check the images before publishing. assets/stadium.jpg is original website artwork, not gameplay.
+## Preview locally
+
+Run `python3 -m http.server 8000` from this repository folder, then open http://localhost:8000/.
+
+## GitHub Pages deployment
+
+1. Open repository Settings, then Pages.
+2. Choose Deploy from a branch.
+3. Select `main` and `/(root)`, then save.
+4. The site is published at https://hachemigamer2010-lab.github.io/koranova/.
+
+## Site files
+
+- `index.html` — content, SEO metadata and VideoGame structured data.
+- `style.css` — responsive design.
+- `main.js` — navigation, trailer embed and gallery behavior.
+- `favicon.svg` — site icon.
+- `stadium.jpg` — artwork used in page backgrounds and social previews.
+- `robots.txt` and `sitemap.xml` — crawler guidance and sitemap.
+
+The gallery loads project images from the KoraNova itch.io page. The YouTube trailer is embedded only after a visitor selects its play control.
+
+## Project status
+
+KoraNova is in development. There is no announced release date or approved public download. Android and Windows are planned platforms, not confirmed releases.
