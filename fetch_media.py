@@ -1,10 +1,24 @@
-"""Run once on your computer: saves your trailer thumbnail and itch.io images into assets/."""
-import urllib.request as u
-P='https://img.itch.zone/aW1hZ2UvNTY2MjQyMC8zNDc2OD'
-files={'trailer.jpg':'https://i.ytimg.com/vi/5IScdO3YiSs/maxresdefault.jpg'}
-for i,p in enumerate(['Y0MC5wbmc=/347x500/In4S8Y.png','Y0MS5wbmc=/347x500/WfCCo8.png','YzOS5wbmc=/347x500/%2FXRt9c.png','Y1NC5wbmc=/347x500/y1RlDp.png'],1):files[f'shot{i}.png']=P+p
-for name,url in files.items():
+"""Optional helper: download website media into an assets/ folder."""
+from pathlib import Path
+from urllib.request import Request, urlopen
+
+ASSETS = Path(__file__).resolve().parent / "assets"
+ASSETS.mkdir(exist_ok=True)
+FILES = {
+    "trailer.jpg": "https://i.ytimg.com/vi/5IScdO3YiSs/maxresdefault.jpg",
+    "shot1.png": "https://img.itch.zone/aW1hZ2UvNTY2MjQyMC8zNDc2ODY0MC5wbmc=/347x500/In4S8Y.png",
+    "shot2.png": "https://img.itch.zone/aW1hZ2UvNTY2MjQyMC8zNDc2ODY0MS5wbmc=/347x500/WfCCo8.png",
+    "shot3.png": "https://img.itch.zone/aW1hZ2UvNTY2MjQyMC8zNDc2ODYzOS5wbmc=/347x500/%2FXRt9c.png",
+    "shot4.png": "https://img.itch.zone/aW1hZ2UvNTY2MjQyMC8zNDc2ODY1NC5wbmc=/347x500/y1RlDp.png",
+}
+for filename, url in FILES.items():
     try:
-        data=u.urlopen(u.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=30).read()
-        open('assets/'+name,'wb').write(data);print('saved',name)
-    except Exception as e:print('failed',name,e)
+        request = Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urlopen(request, timeout=30) as response:
+            data = response.read()
+        if not data:
+            raise ValueError("empty response")
+        (ASSETS / filename).write_bytes(data)
+        print(f"Saved {filename}")
+    except Exception as error:
+        print(f"FAILED {filename}: {error}")
