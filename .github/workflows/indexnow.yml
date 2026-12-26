@@ -10,6 +10,8 @@ on:
       - "sitemap.xml"
       - "stadium.jpg"
       - "favicon.svg"
+      - "llms.txt"
+      - ".github/workflows/indexnow.yml"
   workflow_dispatch:
 
 permissions:
@@ -50,7 +52,7 @@ jobs:
           set -euo pipefail
           KEY="27de0f61ab35ff74f1126a5513e5fcb4"
           KEY_URL="https://hachemigamer2010-lab.github.io/koranova/${KEY}.txt"
-          BODY="$(printf '{"host":"hachemigamer2010-lab.github.io","key":"%s","keyLocation":"%s","urlList":["https://hachemigamer2010-lab.github.io/koranova/"]}' "$KEY" "$KEY_URL")"
+          BODY="$(printf '{"host":"hachemigamer2010-lab.github.io","key":"%s","keyLocation":"%s","urlList":["https://hachemigamer2010-lab.github.io/koranova/","https://hachemigamer2010-lab.github.io/koranova/llms.txt"]}' "$KEY" "$KEY_URL")"
           STATUS="$(curl --silent --show-error --location --output response.txt --write-out '%{http_code}' --request POST 'https://api.indexnow.org/indexnow' --header 'Content-Type: application/json; charset=utf-8' --data "$BODY")"
           cat response.txt
           echo
