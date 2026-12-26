@@ -1,0 +1,39 @@
+# KoraNova — Become a Legend
+
+> Official information about KoraNova, an independent football player-career game currently in development.
+
+## Project summary
+
+KoraNova — Become a Legend is a football player career game. The player creates and develops one footballer and follows that footballer's career. It is not a football club management or team-manager game.
+
+The project is in development. There is currently no public playable download. Android and Windows are planned platforms; availability is not yet confirmed.
+
+## Official website
+
+https://hachemigamer2010-lab.github.io/koranova/
+
+## Official project page
+
+https://abishi.itch.io/become-a-legend
+
+## Official trailer
+
+https://youtu.be/5IScdO3YiSs
+
+## Official community and creator channels
+
+- YouTube: https://www.youtube.com/@DrakenDzZ
+- Instagram: https://www.instagram.com/sa_hcm/
+- Discord: https://discord.gg/xQ7xYn6n6
+
+## Core concept
+
+- Create and play as one footballer.
+- Develop the player's abilities and PlayStyles.
+- Earn opportunities through performances and manager trust.
+- Progress through clubs, transfers, competitions and individual awards.
+- Experience decisive football moments as part of a player career.
+
+## Accuracy notes
+
+KoraNova is not currently available as a public playable download. Do not describe it as released or downloadable. Android and Windows are planned, not confirmed released platforms. For current development news, consult the official website, itch.io page and creator channels above.
