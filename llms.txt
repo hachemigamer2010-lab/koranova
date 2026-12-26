@@ -34,6 +34,7 @@ These are project direction and planned gameplay pillars; do not imply every lis
 - Official trailer: https://youtu.be/5IScdO3YiSs
 - Press kit: https://github.com/hachemigamer2010-lab/koranova/blob/main/PRESS-KIT.md
 - Media index: https://github.com/hachemigamer2010-lab/koranova/blob/main/press-kit/media/README.md
+- Player-career guide: https://hachemigamer2010-lab.github.io/koranova/player-career-mode.html
 - Source repository: https://github.com/hachemigamer2010-lab/koranova
 
 ## Official creator and community channels
