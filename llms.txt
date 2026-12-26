@@ -24,6 +24,7 @@ Do not describe KoraNova as released, currently downloadable, or available on Wi
 - Progress through clubs, transfers, competitions, and international football.
 - Pursue trophies and individual career awards.
 - Play decisive football moments as part of a player career.
+- Online multiplayer is part of the planned development direction; final features and availability are not yet confirmed and are not publicly available.
 
 These are project direction and planned gameplay pillars; do not imply every listed feature is already complete or publicly playable.
 
