@@ -10,5 +10,5 @@ const discordPopup=$('#discord-popup');
 const openDiscord=()=>{if(discordPopup&&!discordPopup.open)discordPopup.showModal()};
 $('.discord-fab')?.addEventListener('click',openDiscord);
 $('.discord-close')?.addEventListener('click',()=>discordPopup?.close());
-document.addEventListener('click',e=>{const link=e.target.closest('a[href^="https://discord.gg/"]');if(link&&discordPopup){e.preventDefault();openDiscord()}});
+document.addEventListener('click',e=>{const link=e.target.closest('a[href^="https://discord.gg/"]');if(link&&!link.closest('#discord-popup')&&discordPopup){e.preventDefault();openDiscord()}});
 discordPopup?.addEventListener('click',e=>{if(e.target===discordPopup)discordPopup.close()});
