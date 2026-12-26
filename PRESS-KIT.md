@@ -60,7 +60,7 @@ For the latest verified project status, use the official website and itch.io pag
 - **Official website:** https://hachemigamer2010-lab.github.io/koranova/
 - **itch.io project page:** https://abishi.itch.io/become-a-legend
 - **Official trailer:** https://youtu.be/5IScdO3YiSs
-- **YouTube:** https://www.youtube.com/@DrakenDzZ
+- **YouTube:** https://www.youtube.com/@KoraNovaGame
 - **Instagram:** https://www.instagram.com/sa_hcm/
 - **Discord community:** https://discord.gg/xQ7xYn6n6
 - **Source repository:** https://github.com/hachemigamer2010-lab/koranova
