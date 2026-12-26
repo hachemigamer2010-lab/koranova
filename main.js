@@ -4,3 +4,11 @@ $('#watch').onclick=()=>{const s=$('.screen'),f=document.createElement('iframe')
 document.querySelectorAll('.reel button').forEach(b=>b.onclick=()=>{$('#big').src=b.firstChild.src;$('dialog').showModal()});
 const gone=i=>{i.parentNode.remove();if(!$('.reel button')){$('.reel').hidden=true;$('#nomedia').hidden=false}};
 document.querySelectorAll('.reel img').forEach(i=>{const fail=()=>{if(i.dataset.r){i.src=i.dataset.r;delete i.dataset.r}else gone(i)};i.onerror=fail;if(i.complete&&!i.naturalWidth)fail()});
+
+// Discord invite popup: all on-page Discord links open the same accessible dialog.
+const discordPopup=$('#discord-popup');
+const openDiscord=()=>{if(discordPopup&&!discordPopup.open)discordPopup.showModal()};
+$('.discord-fab')?.addEventListener('click',openDiscord);
+$('.discord-close')?.addEventListener('click',()=>discordPopup?.close());
+document.addEventListener('click',e=>{const link=e.target.closest('a[href^="https://discord.gg/"]');if(link&&discordPopup){e.preventDefault();openDiscord()}});
+discordPopup?.addEventListener('click',e=>{if(e.target===discordPopup)discordPopup.close()});
