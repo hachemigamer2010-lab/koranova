@@ -68,8 +68,12 @@ For the latest verified project status, use the official website and itch.io pag
 - **Trailer:** https://youtu.be/5IScdO3YiSs
 - **Project page and available gallery material:** https://abishi.itch.io/become-a-legend
 - **Website:** https://hachemigamer2010-lab.github.io/koranova/
+- **Press media folder:** https://github.com/hachemigamer2010-lab/koranova/tree/main/press-kit/media
+- **Media index and usage notes:** https://github.com/hachemigamer2010-lab/koranova/blob/main/press-kit/media/README.md
 
-Please use the official links above when sharing the project. Do not present website preview images as in-game screenshots. For gameplay coverage, use the official trailer and any clearly identified gameplay material published by the creator.
+The media folder includes supplied captures covering a top-corner goal, free-kick setup, goalkeeper mode, career hub, rookie offers, and club kits, plus social video/cover assets. Files marked `_clean` are designated as the preferred unedited captures; files marked `_edited` are edited variants and should be identified as such when used. Please inspect each asset before publication and do not present edited promotional images as unmodified gameplay.
+
+Please use the official links above when sharing the project. No public playable build is currently available; the official trailer and clearly labelled media are the recommended material for coverage.
 
 ## 8. AI-use transparency
 
@@ -94,7 +98,7 @@ KoraNova is an independent project created and led by **DrakenDzZ**. The project
 
 KoraNova is not currently available for public download or public review. Please do not request or distribute unofficial builds. If a review build, press preview, interview opportunity, or additional media becomes available, it will be announced through an official project channel.
 
-For now, the official trailer, website, and itch.io page are the recommended sources for coverage and updates.
+For now, the official trailer, website, itch.io page, and clearly labelled press media folder are the recommended sources for coverage and updates.
 
 ## 12. Ready-to-use descriptions
 
