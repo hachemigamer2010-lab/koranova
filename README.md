@@ -44,3 +44,5 @@ KoraNova — Become a Legend is an independent football player-career game in de
 - **AI/search reference:** [llms.txt](llms.txt)
 
 Use the press kit and official website for current availability and attribution details.
+
+- **Player-career guide:** https://hachemigamer2010-lab.github.io/koranova/player-career-mode.html
